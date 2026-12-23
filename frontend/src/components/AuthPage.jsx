@@ -36,11 +36,13 @@ export default function AuthPage({ onAuthSuccess }) {
     <div className="min-h-screen bg-cream-100 flex items-center justify-center p-4">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-lg border border-cream-200 overflow-hidden">
         <div className="bg-forest-800 px-8 py-7 text-center text-white">
-          <img
-            src={vaultixLogo}
-            alt="Vaultix Legal & Tech"
-            className="w-20 h-20 object-contain mx-auto mb-3"
-          />
+          <div className="w-24 h-24 mx-auto mb-3 rounded-2xl bg-cream-50 border-2 border-gold-400 shadow-lg flex items-center justify-center p-3">
+            <img
+              src={vaultixLogo}
+              alt="Vaultix Legal & Tech"
+              className="w-full h-full object-contain"
+            />
+          </div>
           <h1 className="text-2xl font-bold tracking-tight">
             Task<span className="text-gold-400">Flow</span>
           </h1>

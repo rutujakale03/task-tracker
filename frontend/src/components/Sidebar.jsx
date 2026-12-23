@@ -51,11 +51,13 @@ export default function Sidebar({
         <div>
           <div className="flex items-center justify-between px-6 py-6 border-b border-forest-700">
             <div className="flex items-center gap-3">
-              <img
-                src={vaultixLogo}
-                alt="Vaultix Legal & Tech"
-                className="w-12 h-12 object-contain"
-              />
+              <div className="w-14 h-14 shrink-0 rounded-xl bg-cream-50 border border-gold-400/80 shadow-sm flex items-center justify-center p-2">
+                <img
+                  src={vaultixLogo}
+                  alt="Vaultix Legal & Tech"
+                  className="w-full h-full object-contain"
+                />
+              </div>
               <div>
                 <h1 className="text-xl font-bold tracking-tight text-white">
                   Task<span className="text-gold-400">Flow</span>
