@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "TaskFlow: Backend",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "app.main:app",
+        "--reload",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000"
+      ],
+      "python": "${workspaceFolder}\\backend\\venv\\Scripts\\python.exe",
+      "cwd": "${workspaceFolder}\\backend",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "TaskFlow: Launch Application",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "3000"
+      ],
+      "cwd": "${workspaceFolder}\\frontend",
+      "console": "integratedTerminal",
+      "serverReadyAction": {
+        "pattern": "Local:",
+        "uriFormat": "http://127.0.0.1:3000",
+        "action": "openExternally"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "TaskFlow: Run Full Application",
+      "configurations": [
+        "TaskFlow: Backend",
+        "TaskFlow: Launch Application"
+      ],
+      "stopAll": true
+    }
+  ]
+}
